@@ -531,9 +531,8 @@ section {
 }
 
 .project-image {
-    position: relative;
-    height: 250px;
-    overflow: hidden;
+  height: 250px;
+  background-color: var(--bg-secondary);
 }
 
 .project-image .image-placeholder {
