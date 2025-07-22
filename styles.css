@@ -510,6 +510,9 @@ section {
 }
 
 .project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
     background: var(--bg-primary);
     border-radius: 20px;
     overflow: hidden;
