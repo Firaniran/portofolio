@@ -1,27 +1,52 @@
-# 🚀 Portfolio Website
+# Portfolio Website
 
-Modern portfolio website built with:
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
+Website portofolio pribadi yang berisi beberapa proyek dan karya yang pernah saya buat di bidang web development, UI/UX design, dan desain grafis.
 
-## ✨ Features
-- ✅ Responsive design
-- ✅ Smooth animations
-- ✅ Project filtering system
-- ✅ Interactive contact form
-- ✅ Optimized performance (95+ Lighthouse score)
+## Preview
 
-## 🛠️ Tech Stack
-- **Frontend**: Vite + Vanilla JavaScript
-- **Styling**: Tailwind CSS
-- **Build Tool**: Vite
-- **Deployment**: GitHub Pages
+[Visit My Portfolio](https://firaniran.github.io/portofolio/)
 
-## 🖥️ Live Demo
-👉 [View Live Site](https://firaniran.github.io/portofolio/)
+## Projects
 
-## 📦 Installation
-1. Clone repository:
-   ```bash
-   git clone https://github.com/firaniran/portfolio.git
-2. npm install
-3. npm run dev
+Beberapa karya yang ditampilkan dalam website ini:
+
+- Web Application
+- UI/UX Design
+- Graphic Design
+
+## Built With
+
+- HTML
+- CSS
+- JavaScript
+- Vite
+
+## Run Locally
+
+Clone repository:
+
+```bash
+git clone https://github.com/firaniran/portofolio.git
+```
+
+Masuk ke folder project:
+
+```bash
+cd portofolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Jalankan development server:
+
+```bash
+npm run dev
+```
+
+---
+
+Created by Firani Nur Anjani.
