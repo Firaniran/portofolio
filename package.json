@@ -1,16 +1,12 @@
 {
   "name": "portfolio",
   "type": "module",
-  "homepage": "https://firaniran.github.io/portofolio",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "preview": "vite preview"
   },
   "devDependencies": {
-    "gh-pages": "^6.3.0",
     "vite": "^4.5.14"
   }
 }
